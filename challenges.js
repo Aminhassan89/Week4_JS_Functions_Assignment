@@ -17,7 +17,9 @@
    ------------------------------------------------------------ */
 
 // ✍️ Solve it here ✍️
-
+// Task 1 — Greet User
+function greetUser(name) {
+  return `Hello, ${name}!`;
 
 
 
@@ -32,7 +34,10 @@
    ------------------------------------------------------------ */
 
 // ✍️ Solve it here ✍️
-
+// Task 2 — Tip Calculator
+function calculateTip(bill, tipPercent) {
+  return bill * (tipPercent / 100);
+}
 
 
 
@@ -47,7 +52,10 @@
    ------------------------------------------------------------ */
 
 // ✍️ Solve it here ✍️
-
+// Task 3 — Celsius to Fahrenheit
+function celsiusToFahrenheit(c) {
+  return (c * 9) / 5 + 32;
+}
 
 
 
@@ -62,7 +70,8 @@
    ------------------------------------------------------------ */
 
 // ✍️ Solve it here ✍️
-
+// Task 4 — Is Adult?
+const isAdult = (age) => age >= 18;
 
 
 
